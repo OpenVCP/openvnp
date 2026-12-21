@@ -1,0 +1,11 @@
+[package]
+name = "openvnp-network-engine"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Native Rust SDN engine for OpenVNP and OpenVCP OS"
+
+[workspace]
+
+[dependencies]
+serde_json = "1"
