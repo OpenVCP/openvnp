@@ -1,4 +1,4 @@
-# OpenVNP — Open Virtual Network Platform
+# OpenVNP  -  Open Virtual Network Platform
 
 OpenVNP é a camada SDN nativa e obrigatória do ecossistema OpenVCP. Ele
 implementa o dataplane local e, progressivamente, o control plane distribuído

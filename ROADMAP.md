@@ -42,7 +42,7 @@ como concluído com código, contrato, testes e evidência de execução real.
 
 ## Fases
 
-### v0.1.0 — Foundation
+### v0.1.0  -  Foundation
 
 - [ ] Network Engine Rust modular, com drivers Linux isolados.
 - [ ] Control plane Go em monólito modular.
@@ -51,7 +51,7 @@ como concluído com código, contrato, testes e evidência de execução real.
 - [ ] Modo `standalone` integrado ao OpenVCP OS.
 - [ ] Integração inicial com `ovc net` sem comandos fictícios.
 
-### v0.2.0 — Native Networking
+### v0.2.0  -  Native Networking
 
 - [ ] Linux Bridge, veth, TAP e VLAN 802.1Q.
 - [ ] Associação segura de redes a VMs KVM e containers LXC.
@@ -60,7 +60,7 @@ como concluído com código, contrato, testes e evidência de execução real.
 - [ ] NAT local, persistência, reconciliação e rollback.
 - [ ] Testes isolados com Linux Network Namespaces.
 
-### v0.3.0 — Distributed SDN
+### v0.3.0  -  Distributed SDN
 
 - [ ] Open vSwitch e OVSDB.
 - [ ] OVN Northbound, Southbound, Northd e Controller.
@@ -69,7 +69,7 @@ como concluído com código, contrato, testes e evidência de execução real.
 - [ ] Security Groups e isolamento entre domínios.
 - [ ] Migração de workloads com preservação de conectividade testada.
 
-### v0.4.0 — OpenVNP Appliance
+### v0.4.0  -  OpenVNP Appliance
 
 - [ ] Appliance Alpine com OpenRC, APK e identidade Mineral Iris.
 - [ ] `openvnp-manager`, `openvnp-api`, `openvnp-sdn-controller`,
@@ -78,28 +78,28 @@ como concluído com código, contrato, testes e evidência de execução real.
 - [ ] Modos `standalone`, `integrated` e `external`.
 - [ ] Prevenção de split-brain e recuperação da última configuração válida.
 
-### v0.5.0 — Network Security
+### v0.5.0  -  Network Security
 
 - [ ] Distributed Firewall e políticas versionadas.
 - [ ] Security Groups, microsegmentação e proteção contra spoofing.
 - [ ] Auditoria avançada, deny-by-default e testes de isolamento.
 - [ ] IDS/IPS futuro com Suricata somente após validação de recursos.
 
-### v0.6.0 — Network Edge
+### v0.6.0  -  Network Edge
 
 - [ ] BGP, EVPN, VRF, ECMP e integração FRRouting.
 - [ ] NAT, gateways, floating IP, WireGuard/IPsec e VPN.
 - [ ] Load Balancer, QoS e failover de edge nodes.
 - [ ] Integração com redes físicas sem comprometer a rede de gerenciamento.
 
-### v0.7.0 — Cloud Networking
+### v0.7.0  -  Cloud Networking
 
 - [ ] Integração com OpenCCP para redes por organização e VDC.
 - [ ] Tenant Gateway, Provider Gateway e Network as a Service.
 - [ ] Quotas, políticas, IP público sob demanda e métricas por organização.
 - [ ] Provider Terraform reutilizando contratos canônicos.
 
-### v1.0.0 — Enterprise
+### v1.0.0  -  Enterprise
 
 - [ ] Alta disponibilidade validada com quorum e failover.
 - [ ] Backup e restore do control plane em ambiente isolado.
